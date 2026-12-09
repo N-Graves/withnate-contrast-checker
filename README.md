@@ -1,5 +1,7 @@
 # withnate-contrast-checker
 
+[![CI](https://github.com/N-Graves/withnate-contrast-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-contrast-checker/actions/workflows/ci.yml)
+
 Type two colours, get a pass or fail against WCAG 2.2 AA and AAA. It runs entirely in the browser —
 no upload, no network requests, no storage of any kind. The whole tool is arithmetic over two
 numbers, so there was never a reason for it to be anything else.
